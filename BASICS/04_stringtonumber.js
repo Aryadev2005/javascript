@@ -1,0 +1,13 @@
+console.log(1+2+"2"); // Output: "32" (1 + 2 is evaluated first to 3, then 3 is concatenated with "2" to produce "32")
+console.log("2"+1+2); // Output: "212" ("2" is a string, so 1 and 2 are concatenated as strings, resulting in "212")
+console.log("2"+(1+2)); // Output: "23" (1 + 2 is evaluated first to 3, then "2" is concatenated with "3" to produce "23")
+console.log(+true); // Output: 1 (the unary plus operator converts true to 1)
+console.log(+false); // Output: 0 (the unary plus operator converts false to 0)
+console.log(+""); // Output: 0 (the unary plus operator converts an empty string to 0)
+console.log(+"123"); // Output: 123 (the unary plus operator converts the string "123" to the number 123)
+console.log(+"abc"); // Output: NaN (the unary plus operator cannot convert the string "abc" to a number, resulting in NaN)
+console.log(+"   123   "); // Output: 123 (the unary plus operator ignores leading and trailing whitespace when converting the string to a number)
+console.log(+"0x1A"); // Output: 26 (the unary plus operator can convert hexadecimal strings to numbers, "0x1A" is 26 in decimal)
+console.log(+"0b1010"); // Output: 10 (the unary plus operator can convert binary strings to numbers, "0b1010" is 10 in decimal)
+console.log(+"0o17"); // Output: 15 (the unary plus operator can convert octal strings to numbers, "0o17" is 15 in decimal)
+// unary plus operator is a quick way to convert a string to a number, it can handle various formats of numeric strings, but if the string cannot be converted to a valid number, it will result in NaN.

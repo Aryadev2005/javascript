@@ -1,0 +1,27 @@
+const balance = new Number(1000); // creating a Number object with the value 1000
+// Number objects are rarely used in practice, as it's more common to work with primitive number values, but they can be useful for certain situations where you need to use methods or properties of the Number object. However, it's generally recommended to use primitive numbers for most cases, as they are more efficient and easier to work with.
+console.log(balance); // Output: [Number: 1000] (this is a Number object, not a primitive number)
+console.log(typeof balance); // Output: object (the type of balance is object because it's a Number object)
+console.log(balance.valueOf()); // Output: 1000 (returns the primitive number value of the Number object)
+console.log(balance.__proto__); // Output: Number.prototype (the prototype of the Number object)
+console.log(balance.toFixed(2)); // Output: "1000.00" (formats the number to 2 decimal places)
+console.log(balance.toExponential(2)); // Output: "1.00e+3" (formats the number in exponential notation with 2 decimal places)
+console.log(balance.toString()); // Output: "1000" (converts the number to a string)
+console.log(balance.toLocaleString('en-IN')); // Output: "1,000" (formats the number according to the locale, adding a comma as a thousands separator)
+console.log(balance.toPrecision(3)); // Output: "1.00e+3" (formats the number to a specified precision, in this case 3 significant digits)
+console.log(Maths); // Output: ReferenceError: Maths is not defined (the correct object is Math, not Maths)
+console.log(Math.PI); // Output: 3.141592653589793 (the value of π)
+console.log(Math.E); // Output: 2.718281828459045 (the value of e)
+console.log(Math.sqrt(16)); // Output: 4 (the square root of 16)
+console.log(Math.pow(2, 3)); // Output: 8 (2 raised to the power of 3)
+console.log(Math.abs(-5)); // Output: 5 (the absolute value of -5)
+console.log(Math.round(4.7)); // Output: 5 (rounds 4.7 to the nearest integer)
+console.log(Math.floor(4.7)); // Output: 4 (rounds 4.7 down to the nearest integer)
+console.log(Math.ceil(4.7)); // Output: 5 (rounds 4.7 up to the nearest integer)
+console.log(Math.random()); // Output: a random number between 0 (inclusive) and 1 (exclusive)
+console.log(Math.max(1, 5, 3)); // Output: 5 (returns the maximum value among the arguments)
+console.log(Math.min(1, 5, 3)); // Output: 1 (returns the minimum value among the arguments)
+console.log(Math.floor((Math.random() * 10)+ 1)); // Output: a random number between 0 (inclusive) and 10 (exclusive)
+const min = 10;
+const max = 20;
+console.log(Math.floor(Math.random() * (max - min + 1)) + min); // Output: a random number between 10 (inclusive) and 20 (inclusive)
